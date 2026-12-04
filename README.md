@@ -1,5 +1,14 @@
 # Integration Gateway
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** Provider-neutral TypeScript gateway for REST, SOAP/XML, signed webhooks and asynchronous integration workflows.
+>
+> **ES:** Gateway TypeScript desacoplado de proveedores para REST, SOAP/XML, webhooks firmados y procesos asíncronos.
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 <p align="center"><strong>English</strong> · <a href="./README.es.md">Español</a></p>
 
 > Reusable TypeScript backend for REST APIs, signed webhooks, SOAP/XML, background jobs, retries and enterprise adapters.
